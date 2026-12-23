@@ -1,0 +1,13 @@
+:root {
+  --bg: #000028;
+  --text: #f1b2ce;
+  --accent-color: #ff0070;
+  --title: #db00ff;
+  --control: #ff0070;
+  --decor-text: #000028;
+  --rec: flex;
+  --hover: #ff007066;
+  --cover: url('../images/cover-image-dark.png');
+  --pad: 10px;
+  --gap: 50px;
+}

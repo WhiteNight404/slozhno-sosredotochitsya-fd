@@ -1,0 +1,25 @@
+:root.theme-light {
+  --bg: #fff1f7;
+  --text: #353430;
+  --accent-color: #ff8dcb;
+  --title: #ffc2e6;
+  --control: #353430;
+  --decor-text: #353430;
+  --rec: none;
+  --hover: #35343066;
+  --cover: url('../images/cover-image-light.png');
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fff1f7;
+    --text: #353430;
+    --accent-color: #ff8dcb;
+    --title: #ffc2e6;
+    --control: #353430;
+    --decor-text: #353430;
+    --rec: none;
+    --hover: #35343066;
+    --cover: url('../images/cover-image-light.png');
+  }
+}
